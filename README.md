@@ -1,6 +1,7 @@
 # Feature Engineering
+Trained classification models on customer behavior data to predict bank customer churn. The Random Forest model achieved the best initial performance, with an F1-score of 57%. Evaluated upsampling, downsampling, and class-weighting techniques to address class imbalance. Upsampling the churned customers in the training dataset improved the F1-score from 57% to 60.2%.
 
-Explored a bank customer dataset, performed data preprocessing, and selected relevant features to develop machine learning models for customer churn prediction.
+Identified the most influential predictive features as Age (24.8%), Number of Bank Products (15.1%), and Account Balance (13.7%). Exploratory data analysis revealed that retained customers had an average age of 37.4 and were predominantly male, while churned customers had an average age of 44.8 and were predominantly female.
 ## Overview
 
 Feature engineering improves model performance by converting raw data into informative numerical representations. This project can contain experiments and utilities for:
